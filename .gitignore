@@ -1,0 +1,6 @@
+# Local run output and tooling caches
+out/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
